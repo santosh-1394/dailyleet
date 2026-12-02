@@ -355,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0607-sales-person](https://github.com/santosh-1394/dailyleet/tree/master/0607-sales-person) |
 | [0627-swap-sex-of-employees](https://github.com/santosh-1394/dailyleet/tree/master/0627-swap-sex-of-employees) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/santosh-1394/dailyleet/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
+| [1084-sales-analysis-iii](https://github.com/santosh-1394/dailyleet/tree/master/1084-sales-analysis-iii) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/santosh-1394/dailyleet/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1484-group-sold-products-by-the-date](https://github.com/santosh-1394/dailyleet/tree/master/1484-group-sold-products-by-the-date) |
 | [1517-find-users-with-valid-e-mails](https://github.com/santosh-1394/dailyleet/tree/master/1517-find-users-with-valid-e-mails) |
