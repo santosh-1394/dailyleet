@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/santosh-1394/dailyleet/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0160-intersection-of-two-linked-lists](https://github.com/santosh-1394/dailyleet/tree/master/0160-intersection-of-two-linked-lists) |
 | [0219-contains-duplicate-ii](https://github.com/santosh-1394/dailyleet/tree/master/0219-contains-duplicate-ii) |
+| [0242-valid-anagram](https://github.com/santosh-1394/dailyleet/tree/master/0242-valid-anagram) |
 | [0523-continuous-subarray-sum](https://github.com/santosh-1394/dailyleet/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/santosh-1394/dailyleet/tree/master/0560-subarray-sum-equals-k) |
 | [0594-longest-harmonious-subsequence](https://github.com/santosh-1394/dailyleet/tree/master/0594-longest-harmonious-subsequence) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/santosh-1394/dailyleet/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/santosh-1394/dailyleet/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/santosh-1394/dailyleet/tree/master/0088-merge-sorted-array) |
+| [0242-valid-anagram](https://github.com/santosh-1394/dailyleet/tree/master/0242-valid-anagram) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/santosh-1394/dailyleet/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0594-longest-harmonious-subsequence](https://github.com/santosh-1394/dailyleet/tree/master/0594-longest-harmonious-subsequence) |
 | [0977-squares-of-a-sorted-array](https://github.com/santosh-1394/dailyleet/tree/master/0977-squares-of-a-sorted-array) |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0227-basic-calculator-ii](https://github.com/santosh-1394/dailyleet/tree/master/0227-basic-calculator-ii) |
+| [0242-valid-anagram](https://github.com/santosh-1394/dailyleet/tree/master/0242-valid-anagram) |
 | [0316-remove-duplicate-letters](https://github.com/santosh-1394/dailyleet/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/santosh-1394/dailyleet/tree/master/0402-remove-k-digits) |
 | [0844-backspace-string-compare](https://github.com/santosh-1394/dailyleet/tree/master/0844-backspace-string-compare) |
