@@ -256,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/santosh-1394/dailyleet/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/santosh-1394/dailyleet/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/santosh-1394/dailyleet/tree/master/0160-intersection-of-two-linked-lists) |
+| [0206-reverse-linked-list](https://github.com/santosh-1394/dailyleet/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/santosh-1394/dailyleet/tree/master/0328-odd-even-linked-list) |
 | [0707-design-linked-list](https://github.com/santosh-1394/dailyleet/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/santosh-1394/dailyleet/tree/master/0876-middle-of-the-linked-list) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/santosh-1394/dailyleet/tree/master/0002-add-two-numbers) |
+| [0206-reverse-linked-list](https://github.com/santosh-1394/dailyleet/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/santosh-1394/dailyleet/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/santosh-1394/dailyleet/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/santosh-1394/dailyleet/tree/master/0342-power-of-four) |
